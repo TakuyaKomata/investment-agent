@@ -1,0 +1,12 @@
+# データ取得
+yfinance>=0.2.40
+requests>=2.31.0
+pandas>=2.0.0
+beautifulsoup4>=4.12.0
+
+# 分析
+numpy>=1.24.0
+
+# CLI / 表示
+rich>=13.0.0
+click>=8.1.0

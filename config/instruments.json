@@ -1,0 +1,37 @@
+{
+  "_comment": "SBI証券で取引可能な対象資産。S株（単元未満株）対応のものを中心に。",
+  "_comment2": "このリストは初期サンプル。必要に応じて追加・編集してください。",
+
+  "stocks_jp": [
+    {"ticker": "7203.T", "name": "トヨタ自動車", "sbi_s_kabu": true},
+    {"ticker": "9984.T", "name": "ソフトバンクグループ", "sbi_s_kabu": true},
+    {"ticker": "6758.T", "name": "ソニーグループ", "sbi_s_kabu": true},
+    {"ticker": "8306.T", "name": "三菱UFJフィナンシャル・グループ", "sbi_s_kabu": true},
+    {"ticker": "9432.T", "name": "日本電信電話", "sbi_s_kabu": true},
+    {"ticker": "7974.T", "name": "任天堂", "sbi_s_kabu": true}
+  ],
+
+  "stocks_us": [
+    {"ticker": "AAPL", "name": "Apple"},
+    {"ticker": "MSFT", "name": "Microsoft"},
+    {"ticker": "NVDA", "name": "NVIDIA"},
+    {"ticker": "GOOGL", "name": "Alphabet"}
+  ],
+
+  "etfs_jp": [
+    {"ticker": "1326.T", "name": "SPDRゴールド・シェア（金ETF）"},
+    {"ticker": "1542.T", "name": "純銀上場信託（銀ETF）"},
+    {"ticker": "1541.T", "name": "純プラチナ上場信託"},
+    {"ticker": "1540.T", "name": "純金上場信託"},
+    {"ticker": "1306.T", "name": "TOPIX連動型ETF"},
+    {"ticker": "1321.T", "name": "日経225連動型ETF"}
+  ],
+
+  "commodities_reference": {
+    "_comment": "参考価格として参照する商品先物等",
+    "gold_usd": "GC=F",
+    "silver_usd": "SI=F",
+    "platinum_usd": "PL=F",
+    "usdjpy": "JPY=X"
+  }
+}
