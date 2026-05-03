@@ -25,4 +25,11 @@ Thumbs.db
 # Reports (個人の判断ログなので git には入れない設定にしておく。
 # 共有したい場合は !reports/ で個別に許可)
 reports/*.md
+reports/*.log
 !reports/README.md
+
+# Run logs at repo root
+*.log
+
+# Config cache
+config/.cache/

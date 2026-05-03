@@ -1,12 +1,12 @@
 {
   "_comment": "リスク制約。Risk Guardian がこれを基準に拒否権を発動する。",
 
-  "initial_capital_jpy": 50000,
-  "absolute_floor_jpy": 45000,
+  "initial_capital_jpy": 500000,
+  "absolute_floor_jpy": 450000,
   "_comment_floor": "ここを割るリスクが見えたら即 NO-GO（元本-10%）",
 
-  "max_position_per_trade_pct": 60,
-  "_comment_position": "1回のトレードに使える最大割合（残り40%は現金または分散先）",
+  "max_position_per_trade_pct": 100,
+  "_comment_position": "1銘柄=1単元が上限。単元株価が予算を超える銘柄はS株で対応。",
 
   "max_loss_per_trade_pct": 12,
   "_comment_loss": "1トレードあたり許容最大損失（含み損ベース）。期間延長に伴いやや緩和。",
@@ -23,8 +23,8 @@
   "earnings_buffer_days": 14,
   "_comment_earnings": "決算発表日の前後この日数以内は原則 VETO",
 
-  "min_daily_volume_jpy": 100000000,
-  "_comment_volume": "1日平均売買代金が1億円未満は流動性不足として VETO",
+  "min_daily_volume_jpy": 50000000,
+  "_comment_volume": "1日平均売買代金が5,000万円未満は流動性不足として VETO（中小型株対応で引き下げ）",
 
   "max_margin_ratio": 50,
   "_comment_margin": "信用倍率がこれを超える銘柄はVETO（戻り売り圧力過大）"

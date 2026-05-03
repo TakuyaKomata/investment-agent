@@ -1,0 +1,350 @@
+{
+  "generated_at": "2026-05-01T01:22:41.416693+00:00",
+  "elapsed_sec": 1714.4,
+  "universe_size": 1292,
+  "universe_errors": [
+    "TOPIX Core30 取得失敗"
+  ],
+  "usdjpy": null,
+  "filters": {
+    "budget_jpy": 500000,
+    "min_daily_volume_jpy": 50000000,
+    "earnings_buffer_days": 14,
+    "min_market_cap_jpy": 20000000000.0,
+    "max_market_cap_jpy": 300000000000.0
+  },
+  "stage2": {
+    "passed": 726,
+    "rejected": 566
+  },
+  "stage3": {
+    "scored": 726
+  },
+  "stage4_skipped": false,
+  "watchlist": [
+    {
+      "ticker": "1950.T",
+      "name": "日本電設工業",
+      "market": "JP",
+      "composite": 0.6232158274856185,
+      "components": {
+        "momentum": 1.746099159231633,
+        "value": -0.04162302265874523,
+        "quality": -0.16490461814919094,
+        "yield": -0.29846898511820685,
+        "low_vol": -0.7635869623636865
+      },
+      "missing": [],
+      "low_coverage_bonus": 0.3,
+      "raw": {
+        "last_close": 4665.0,
+        "momentum_3m": 36.39796846131054,
+        "per": 17.440556,
+        "forward_pe": 26.19315,
+        "roe": 9.0679996,
+        "div_yield": 2.6,
+        "volatility_60d": 49.13511034684228,
+        "avg_dollar_volume": 702665625.0,
+        "market_cap": 272306798592.0,
+        "next_earnings_days": -276,
+        "num_analysts": 1,
+        "margin_ratio": null
+      },
+      "error": null,
+      "notes": [],
+      "tech": {
+        "rsi14": 28.99628252788105,
+        "above_ma200": true,
+        "volume_ratio": 0.9809156531197468,
+        "pass_tech": true,
+        "notes": []
+      },
+      "hidden_gem": {
+        "score": 30,
+        "label": "🔄 調整中",
+        "components": [
+          {
+            "label": "RSI",
+            "score": 20,
+            "reason": "29.0 (まだ買われてない)"
+          },
+          {
+            "label": "出来高",
+            "score": 10,
+            "reason": "出来高比 0.98x (低位)"
+          }
+        ]
+      }
+    },
+    {
+      "ticker": "4384.T",
+      "name": "ラクスル",
+      "market": "JP",
+      "composite": 0.6092034997017357,
+      "components": {
+        "momentum": -0.4558285056548955,
+        "value": -0.0486170809967047,
+        "quality": 0.6889709852252689,
+        "yield": 0.5055671087443662,
+        "low_vol": 1.613641361605578
+      },
+      "missing": [],
+      "low_coverage_bonus": 0.3,
+      "raw": {
+        "last_close": 1888.0,
+        "momentum_3m": -5.030181086519114,
+        "per": 35.589066,
+        "forward_pe": 42.02092,
+        "roe": 16.535999,
+        "div_yield": 16.0,
+        "volatility_60d": 11.202616635726157,
+        "avg_dollar_volume": 173696000.0,
+        "market_cap": 112527376384.0,
+        "next_earnings_days": 40,
+        "num_analysts": 2,
+        "margin_ratio": null
+      },
+      "error": null,
+      "notes": [],
+      "tech": {
+        "rsi14": 57.14285714285714,
+        "above_ma200": true,
+        "volume_ratio": 1.5954787523095315,
+        "pass_tech": true,
+        "notes": []
+      },
+      "hidden_gem": {
+        "score": 0,
+        "label": "⛔ 織り込み済み or リスク優位",
+        "components": [
+          {
+            "label": "RSI",
+            "score": 0,
+            "reason": "57.1 (既に強い)"
+          }
+        ]
+      }
+    }
+  ],
+  "rejected_sample": [
+    {
+      "ticker": "1333.T",
+      "name": "Ｕｍｉｏｓ",
+      "reasons": [
+        "決算9日前"
+      ]
+    },
+    {
+      "ticker": "1375.T",
+      "name": "ユキグニファクトリー",
+      "reasons": [
+        "売買代金<¥50,000,000"
+      ]
+    },
+    {
+      "ticker": "1414.T",
+      "name": "ショーボンドホールディングス",
+      "reasons": [
+        "決算9日前"
+      ]
+    },
+    {
+      "ticker": "1417.T",
+      "name": "ミライト・ワン",
+      "reasons": [
+        "決算10日前",
+        "時価総額>¥300,000,000,000"
+      ]
+    },
+    {
+      "ticker": "1515.T",
+      "name": "日鉄鉱業",
+      "reasons": [
+        "決算11日前"
+      ]
+    },
+    {
+      "ticker": "1662.T",
+      "name": "石油資源開発",
+      "reasons": [
+        "決算11日前",
+        "時価総額>¥300,000,000,000"
+      ]
+    },
+    {
+      "ticker": "1719.T",
+      "name": "安藤・間",
+      "reasons": [
+        "決算12日前"
+      ]
+    },
+    {
+      "ticker": "1780.T",
+      "name": "ヤマウラ",
+      "reasons": [
+        "売買代金<¥50,000,000"
+      ]
+    },
+    {
+      "ticker": "1820.T",
+      "name": "西松建設",
+      "reasons": [
+        "決算10日前"
+      ]
+    },
+    {
+      "ticker": "1833.T",
+      "name": "奥村組",
+      "reasons": [
+        "決算13日前"
+      ]
+    },
+    {
+      "ticker": "1835.T",
+      "name": "東鉄工業",
+      "reasons": [
+        "決算12日前"
+      ]
+    },
+    {
+      "ticker": "1860.T",
+      "name": "戸田建設",
+      "reasons": [
+        "決算13日前",
+        "時価総額>¥300,000,000,000"
+      ]
+    },
+    {
+      "ticker": "1861.T",
+      "name": "熊谷組",
+      "reasons": [
+        "決算13日前"
+      ]
+    },
+    {
+      "ticker": "1873.T",
+      "name": "日本ハウスホールディングス",
+      "reasons": [
+        "売買代金<¥50,000,000",
+        "時価総額<¥20,000,000,000"
+      ]
+    },
+    {
+      "ticker": "1878.T",
+      "name": "大東建託",
+      "reasons": [
+        "時価総額>¥300,000,000,000"
+      ]
+    },
+    {
+      "ticker": "1893.T",
+      "name": "五洋建設",
+      "reasons": [
+        "決算6日前",
+        "時価総額>¥300,000,000,000"
+      ]
+    },
+    {
+      "ticker": "1911.T",
+      "name": "住友林業",
+      "reasons": [
+        "決算5日前",
+        "時価総額>¥300,000,000,000"
+      ]
+    },
+    {
+      "ticker": "1942.T",
+      "name": "関電工",
+      "reasons": [
+        "時価総額>¥300,000,000,000"
+      ]
+    },
+    {
+      "ticker": "1944.T",
+      "name": "きんでん",
+      "reasons": [
+        "時価総額>¥300,000,000,000"
+      ]
+    },
+    {
+      "ticker": "1951.T",
+      "name": "エクシオグループ",
+      "reasons": [
+        "決算11日前",
+        "時価総額>¥300,000,000,000"
+      ]
+    },
+    {
+      "ticker": "1959.T",
+      "name": "クラフティア",
+      "reasons": [
+        "時価総額>¥300,000,000,000"
+      ]
+    },
+    {
+      "ticker": "1961.T",
+      "name": "三機工業",
+      "reasons": [
+        "時価総額>¥300,000,000,000"
+      ]
+    },
+    {
+      "ticker": "1969.T",
+      "name": "高砂熱学工業",
+      "reasons": [
+        "決算10日前",
+        "時価総額>¥300,000,000,000"
+      ]
+    },
+    {
+      "ticker": "1979.T",
+      "name": "大氣社",
+      "reasons": [
+        "決算13日前"
+      ]
+    },
+    {
+      "ticker": "1980.T",
+      "name": "ダイダン",
+      "reasons": [
+        "決算11日前",
+        "時価総額>¥300,000,000,000"
+      ]
+    },
+    {
+      "ticker": "2001.T",
+      "name": "ニップン",
+      "reasons": [
+        "決算10日前"
+      ]
+    },
+    {
+      "ticker": "2120.T",
+      "name": "ＬＩＦＵＬＬ",
+      "reasons": [
+        "決算10日前"
+      ]
+    },
+    {
+      "ticker": "2121.T",
+      "name": "ＭＩＸＩ",
+      "reasons": [
+        "決算13日前"
+      ]
+    },
+    {
+      "ticker": "2124.T",
+      "name": "ジェイエイシーリクルートメント",
+      "reasons": [
+        "決算5日前"
+      ]
+    },
+    {
+      "ticker": "2130.T",
+      "name": "メンバーズ",
+      "reasons": [
+        "時価総額<¥20,000,000,000"
+      ]
+    }
+  ]
+}

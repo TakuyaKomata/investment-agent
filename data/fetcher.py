@@ -76,6 +76,19 @@ def compute_indicators(df) -> TechnicalIndicators:
         ind.notes.append("データが空")
         return ind
 
+    # 当日分が NaN のことがある (場中・休場直後等) → Close が NaN の行を落とす
+    # MultiIndex カラム (例: [("Close","7203.T")]) と単純カラム ("Close") の両対応
+    try:
+        close_series = df["Close"]
+        if hasattr(close_series, "squeeze"):
+            close_series = close_series.squeeze()
+        df = df[close_series.notna()]
+    except Exception:
+        pass
+    if len(df) == 0:
+        ind.notes.append("データが NaN のみ")
+        return ind
+
     close = df["Close"].squeeze()
     high = df["High"].squeeze()
     low = df["Low"].squeeze()
